@@ -30,8 +30,8 @@
 
 ## 💼 Experience
 
-- ☁️ AWS Cloud Security Instructor **@** **Digital Egypt Pioneers Initiative - DEPI**
 - ☁️ AWS Machine Learning Instructor **@** **Digital Egypt Pioneers Initiative - DEPI**
+- ☁️ AWS Cloud Security Instructor **@** **Digital Egypt Pioneers Initiative - DEPI**
 - 📚 DevOps & Cloud Instructor **@** **Instant Software Solutions**
 - 👨‍💻 DevOps & Cloud Engineer **@** **IX Solutions**
 - ⚙️ DevOps & Cloud Engineer **@** **GeeksCode**
